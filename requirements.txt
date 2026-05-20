@@ -1,0 +1,96 @@
+# =========================
+# CORE LANGCHAIN + OPENAI
+# =========================
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+
+# =========================
+# OPENAI SDK
+# =========================
+openai
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+python-dotenv
+
+# =========================
+# TAVILY SEARCH TOOL
+# =========================
+tavily-python
+
+# =========================
+# WEB SCRAPING
+# =========================
+beautifulsoup4
+requests
+lxml
+html5lib
+
+# =========================
+# ASYNC SUPPORT
+# =========================
+aiohttp
+httpx
+
+# =========================
+# DATA HANDLING
+# =========================
+pandas
+numpy
+
+# =========================
+# TOKEN COUNTING
+# =========================
+tiktoken
+
+# =========================
+# JSON / VALIDATION
+# =========================
+pydantic
+
+# =========================
+# LOGGING / DEBUGGING
+# =========================
+rich
+
+# =========================
+# FASTAPI (OPTIONAL API SERVER)
+# =========================
+fastapi
+uvicorn
+
+# =========================
+# STREAMLIT (OPTIONAL UI)
+# =========================
+streamlit
+
+# =========================
+# VECTOR STORE (OPTIONAL FUTURE USE)
+# =========================
+faiss-cpu
+chromadb
+
+# =========================
+# EMBEDDINGS SUPPORT
+# =========================
+sentence-transformers
+
+# =========================
+# RETRIES / ROBUSTNESS
+# =========================
+tenacity
+
+# =========================
+# PARSING & UTILITIES
+# =========================
+pyyaml
+
+# =========================
+# JUPYTER (OPTIONAL)
+# =========================
+notebook
+ipykernel
